@@ -22,4 +22,6 @@ public class UserResponse {
 	private Role role;
 	
 	private String url;
+	
+	private String token;
 }

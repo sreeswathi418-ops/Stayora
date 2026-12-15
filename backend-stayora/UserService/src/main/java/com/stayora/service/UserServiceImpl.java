@@ -7,17 +7,40 @@ import com.stayora.dto.UserRequest;
 import com.stayora.dto.UserResponse;
 import com.stayora.entity.User;
 import com.stayora.repository.UserRepository;
+import com.stayora.security.JwtUtil;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Service;
 
+
+@Service
 public class UserServiceImpl implements UserService{
 	
 	@Autowired
 	private UserRepository repo;
+	private PasswordEncoder passwordEncoder;
+	private JwtUtil jwtUtil;
+	
 	@Override
-	public UserResponse login() {
-		// TODO Auto-generated method stub
-		return null;
-	}
+	public UserResponse login(UserRequest request) {
 
+	    User user = repo.findByUsername(request.getUsername())
+	            .orElseThrow(() ->
+	                new RuntimeException("Invalid username or password"));
+
+	    if (!passwordEncoder.matches(request.getPassword(), user.getPassword())) {
+	        throw new RuntimeException("Invalid username or password");
+	    }
+
+	    String token = jwtUtil.generateToken(user.getUsername());
+
+	    return UserResponse.builder()
+	            .id(user.getId())
+	            .username(user.getUsername())
+	            .contact(user.getContact())
+	            .role(user.getRole())
+	            .token(token)
+	            .build();
+	}
 	@Override
 	public UserResponse addUser(UserRequest request) {
 		// TODO Auto-generated method stub

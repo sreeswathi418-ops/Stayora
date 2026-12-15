@@ -7,7 +7,7 @@ import com.stayora.dto.UserResponse;
 
 public interface UserService {
 	
-	UserResponse login();
+	UserResponse login(UserRequest userRequest);
 	
 	UserResponse addUser(UserRequest request);
 	
