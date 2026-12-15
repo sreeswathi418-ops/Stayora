@@ -1,0 +1,5 @@
+package com.stayora.security;
+
+public class JwtFilter {
+
+}

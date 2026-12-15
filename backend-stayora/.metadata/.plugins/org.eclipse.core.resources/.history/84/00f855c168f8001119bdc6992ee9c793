@@ -1,0 +1,5 @@
+package com.stayora.service;
+
+public interface UserService {
+
+}

@@ -1,0 +1,5 @@
+package com.stayora.repository;
+
+public interface UserRepository {
+
+}
