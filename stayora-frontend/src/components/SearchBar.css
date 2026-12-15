@@ -1,0 +1,120 @@
+.searchBar {
+    position: relative;
+    flex: 0 1 40rem;
+    min-width: 12rem;
+    margin: 5px 4px 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.searchBarForm {
+    display: flex;
+    height: 2.5rem;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgb(246, 232, 232);
+    border-radius: 20px;
+}
+
+.searchBarForm input {
+    flex: 1;
+    min-width: 0;
+    padding: 0 12px;
+    border: 0;
+    outline: none;
+    background: transparent;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: .9rem;
+}
+
+.searchBarForm button {
+    width: 3rem;
+    border: 0;
+    background: rgb(201, 158, 158);
+    color: #fff;
+    cursor: pointer;
+}
+
+.searchBarForm button:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+.searchBarResults {
+    position: absolute;
+    z-index: 20;
+    top: calc(100% + 6px);
+    right: 0;
+    left: 0;
+    max-height: min(24rem, 65vh);
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 7px;
+    border: 2px solid #e7dedd;
+    border-radius: 20px !important;
+    clip-path: inset(0 round 20px);
+    background-clip: padding-box;
+    background: #fff;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+}
+
+.searchBarResults > p {
+    margin: 8px;
+    color: #665858;
+}
+
+.searchBarMessage {
+    padding: 8px 10px;
+    font-size: .85rem;
+}
+
+.searchBarResult {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 12px;
+    padding: 9px;
+    border: 0;
+    border-radius: 8px;
+    background: #fff;
+    text-align: left;
+    cursor: pointer;
+}
+
+.searchBarResult:hover,
+.searchBarResult:focus-visible {
+    background: #f8f1f1;
+    outline: none;
+}
+
+.searchBarResult img {
+    width: 58px;
+    height: 52px;
+    flex: 0 0 58px;
+    border-radius: 8px;
+    background: #f2ecea;
+    object-fit: cover;
+}
+
+.searchBarResultText {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.searchBarResultText strong {
+    overflow: hidden;
+    color: #302b29;
+    font-size: .9rem;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.searchBarResultText small {
+    overflow: hidden;
+    color: #777;
+    font-size: .78rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

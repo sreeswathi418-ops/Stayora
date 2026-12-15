@@ -1,0 +1,267 @@
+.addProperty {
+    min-height: 100vh;
+    color: #292625;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+
+.addPropertyMain {
+    width: min(100% - 36px, 940px);
+    margin: 0 auto;
+    padding: 46px 0 72px;
+}
+
+.addPropertyHeading {
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.addPropertyEyebrow {
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .19em;
+}
+
+.addPropertyHeading h1 {
+    margin: 10px 0 8px;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 500;
+    letter-spacing: -.04em;
+}
+
+.addPropertyHeading p,
+.addPropertySectionHeading p {
+    margin: 0;
+    color: #77706d;
+    font-size: .92rem;
+    line-height: 1.6;
+}
+
+.addPropertyForm {
+    overflow: hidden;
+    border: 2px solid #61696b;
+    background-color: #eef4f6;;
+    box-shadow: 0 18px 48px rgb(52 38 36 / 7%);
+
+}
+
+.addPropertySection {
+    padding: 30px 38px 34px;
+}
+
+.addPropertySectionHeading {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.addPropertySectionHeading h2 {
+    margin: 2px 0 5px;
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+.addPropertyGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+}
+
+.addPropertyField {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #4c4542;
+
+    font-size: .82rem;
+    font-weight: 600;
+}
+
+.addPropertyFieldWide {
+    grid-column: 1 / -1;
+}
+
+.addPropertyField input,
+.addPropertyField textarea,
+.addPropertyFacilityEntry input {
+    width: 100%;
+    min-height: 46px;
+    box-sizing: border-box;
+    padding: 11px 13px;
+    border: 1px solid rgb(48, 55, 55);
+    border-radius: 8px;
+    outline: none;
+    background: #fff;
+    color: #292625;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: .92rem;
+    font-weight: 400;
+    transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+.addPropertyField textarea {
+    min-height: 112px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+
+
+
+.addPropertyInputWithSuffix {
+    position: relative;
+}
+
+.addPropertyInputWithSuffix input {
+    padding-left: 30px;
+}
+
+.addPropertyFacilityBlock {
+    margin-top: 22px;
+}
+
+.addPropertyFacilityEntry {
+    display: flex;
+    gap: 9px;
+    margin-top: 8px;
+}
+
+.addPropertyButton {
+    border: 1px solid rgb(201, 158, 158);
+    border-radius: 6px;
+    padding: 8px 16px;
+    background: rgb(201, 158, 158);
+    color: #fff;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+.addPropertyButton:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+.addPropertyTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.addPropertyTag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    border: 1px solid #ead9d6;
+    border-radius: 20px;
+    background: #fffaf9;
+    color: #754347;
+    font-size: .78rem;
+}
+
+.addPropertyPhotoDrop {
+    display: flex;
+    min-height: 190px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 2px dashed #98afc3;
+    border-radius: 12px;
+    color: #4c4542;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+.addPropertyPhotoIcon {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 3px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e6f1f5;
+    color: rgba(68, 129, 187, 0.6);
+    font-size: 1.25rem;
+}
+
+.addPropertyPhotoDrop strong {
+    font-size: .9rem;
+}
+
+
+.addPropertyPhotoDrop input {
+    max-width: 225px;
+    margin-top: 5px;
+    color: #77706d;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: .76rem;
+}
+
+.addPropertyActions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 22px 38px;
+    background:#e6f1f5;
+}
+
+.addPropertyActions p {
+    margin: 0;
+    color: #827a77;
+    font-size: .78rem;
+    line-height: 1.5;
+}
+
+.addPropertyActions p {
+    position: absolute;
+    left: 38px;
+}
+
+.addPropertyMessage {
+    margin-bottom: 16px;
+    padding: 12px 15px;
+    border: 1px solid #e8cfca;
+    border-radius: 8px;
+    background: #fffaf8;
+    color: #82464a;
+    font-size: .88rem;
+}
+
+@media (max-width: 640px) {
+    .addPropertyMain {
+        width: min(100% - 24px, 940px);
+        padding: 30px 0 48px;
+    }
+
+    .addPropertySection {
+        padding: 24px 20px 28px;
+    }
+
+    .addPropertyGrid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .addPropertyFieldWide {
+        grid-column: auto;
+    }
+
+    .addPropertyActions {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .addPropertyActions p {
+        position: static;
+        text-align: center;
+    }
+
+}

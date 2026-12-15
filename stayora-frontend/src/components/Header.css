@@ -1,0 +1,32 @@
+.header{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    min-width: 0;
+    position: sticky;
+    top:0px;
+    background-color: rgb(237, 238, 241);
+    height: 90px;
+    margin-top: 0;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.header h1{
+   margin-top: 0;
+   font-size: clamp(1px, 4vw, 2rem);
+   color: rgb(185, 50, 50);
+
+
+}
+
+h3{
+   color:  rgb(185, 50, 50);
+    
+}
+@media(max-width:990px){
+    .header h1{
+        display: none;
+
+    }
+}

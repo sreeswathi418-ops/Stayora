@@ -1,0 +1,6 @@
+com\stayora\configuration\SwaggerConfig.class
+com\stayora\exception\ResourceNotFoundException.class
+com\stayora\entity\Property.class
+com\stayora\PropertyServiceApplication.class
+com\stayora\client\ReviewClientFallback.class
+com\stayora\client\ReviewClient.class

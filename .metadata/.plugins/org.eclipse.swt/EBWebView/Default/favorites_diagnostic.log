@@ -1,0 +1,29 @@
+2026-11-06 11:38:46.847: [INFO] CurrentProfilePath: D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-06 11:38:46.847: [INFO] Profiles total count: 1
+2026-11-06 11:38:46.847: [INFO] Profile: name=Profile 1 path=D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-11-06 11:38:46.847: [INFO] LastUsedProfileDir: D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-06 11:38:46.847: [INFO] OnDoneLoading sync enabled: 0
+2026-11-06 11:38:46.847: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-06 11:38:46.847: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-06 11:38:46.847: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-06 11:38:51.288: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-06 11:41:03.185: [INFO] CurrentProfilePath: D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-06 11:41:03.185: [INFO] Profiles total count: 1
+2026-11-06 11:41:03.185: [INFO] Profile: name=Profile 1 path=D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-06T11:38:47.102Z
+2026-11-06 11:41:03.185: [INFO] LastUsedProfileDir: D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-06 11:41:03.185: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-06T11:38:47.102Z
+2026-11-06 11:41:03.185: [INFO] OnDoneLoading sync enabled: 0
+2026-11-06 11:41:03.185: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-06 11:41:03.185: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-06 11:41:03.185: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-06 11:41:03.221: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-06 11:41:41.993: [INFO] CurrentProfilePath: D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-06 11:41:41.993: [INFO] Profiles total count: 1
+2026-11-06 11:41:41.993: [INFO] Profile: name=Profile 1 path=D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-06T11:38:47.102Z
+2026-11-06 11:41:41.993: [INFO] LastUsedProfileDir: D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-06 11:41:41.993: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\PROJECTWORKSPACE\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-06T11:38:47.102Z
+2026-11-06 11:41:41.993: [INFO] OnDoneLoading sync enabled: 0
+2026-11-06 11:41:41.993: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-06 11:41:41.993: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-06 11:41:41.993: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-06 11:41:48.554: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

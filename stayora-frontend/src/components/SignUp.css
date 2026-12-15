@@ -1,0 +1,58 @@
+.signup form{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+}
+.signup{
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    font-family: 'Courier New', Courier, monospace;
+}
+.signup input{
+    width: 350px;
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid rgb(169, 168, 168);
+    
+}
+.signup form select{
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid rgb(169, 168, 168);
+    font-family: 'Courier New', Courier, monospace;
+
+}
+.signup form label{
+    color: grey;
+    margin-bottom: 10px;
+    
+    
+}
+.signup img{
+    height: 600px;
+    width: 640px;
+    margin-left: 150px;
+}
+.signup button{
+    width: 90px;
+    height: 28px;
+    align-self: center;
+    margin-top: 20px;
+    background-color: rgb(158, 23, 23);
+    border: 1px solid rgb(158, 23, 23);
+    color: white;
+    border-radius: 5px;
+}
+.signup button:hover{
+    box-shadow: 2px 2px 2px rgb(183, 183, 183);
+}
+.signup img{
+    margin-left: 220px;
+}
+p{
+   color:  black;
+}
+.signup h3{
+     color:  black;
+}

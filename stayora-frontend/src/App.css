@@ -1,0 +1,19 @@
+.image{
+    height: 100%;
+    margin-left: 2%;
+    line-height: 1%;
+    width: 96%;
+}
+footer{
+    height: 300px;
+    width: 100%;
+    background-color: rgb(237, 238, 241) ;
+}
+.app{
+    font-family:'Courier New', Courier, monospace;
+    font-size: 15px;
+}
+h3{
+   color:  rgb(185, 50, 50);
+}
+

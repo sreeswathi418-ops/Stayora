@@ -1,0 +1,53 @@
+.login{
+    padding-top: 5%;
+    padding-left: 7%;
+    width: 50%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Courier New', Courier, monospace;
+}
+.login input{
+    border-radius: 5px;
+    line-height: 25px;
+    width: 380px;
+    border: 1px solid rgb(177, 175, 175);
+    
+}
+.login label{
+    color: grey;
+}
+.login button{
+    width: 15%;
+    margin-left: 25%;
+    height: 30px;
+    background-color: rgb(158, 23, 23);
+    color: white;
+    border: rgb(158, 23, 23);
+    margin-top:5%;
+    border-radius: 5px;
+}
+.login button:hover{
+    box-shadow: 2px 0.5px 0.5px  grey;
+}
+.loginPage{
+    display: flex;
+    flex-direction: row;
+}
+.loginPage .sideImage img{
+    height: 600px;
+    width: 650px;
+    
+}
+
+.login p{
+    color: grey;
+
+}
+.loginPage link{
+    font-size: 1pxs;
+}
+.loginPage  div h3{
+   color:  black;
+}
+

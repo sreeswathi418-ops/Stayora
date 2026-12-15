@@ -1,0 +1,35 @@
+.reservationCards{
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.reservationCard{
+    line-height: 25px;
+    margin-top: 20px;
+    margin-right: 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 4px 2px 4px 2px rgb(210, 209, 209);
+
+}
+button{
+    font-family: 'Courier New', Courier, monospace;
+}
+.reservationCard button{
+    border-radius: 5px;
+    width: 100px;
+    align-self: center;
+    background-color: rgb(201, 158, 158);
+    margin-top: 20px;
+    color: white;
+}
+.reservationCard img{
+    width: 260px;
+    height: 200px;
+}

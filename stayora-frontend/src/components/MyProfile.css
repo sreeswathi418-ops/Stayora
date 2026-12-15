@@ -1,0 +1,346 @@
+.profilePage {
+    min-height: 100vh;
+    color: #292625;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.profilePageMain {
+    width: min(100% - 40px, 980px);
+    margin: 0 auto;
+    padding: 52px 0 72px;
+}
+
+.profileHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+
+
+.profileHeading h1 {
+    margin: 8px 0 6px;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 500;
+    letter-spacing: -.04em;
+}
+
+.profileIntro {
+    margin: 0;
+    color: #77706d;
+    font-size: .95rem;
+    line-height: 1.6;
+}
+
+.profileHeadingIcon {
+    display: grid;
+    width: 58px;
+    height: 58px;
+    place-items: center;
+    border-radius: 50%;
+    color: #4d4da3;
+    font-size: 1.3rem;
+}
+
+.profileCard {
+    overflow: hidden;
+    border: 1px solid #083932;
+    box-shadow: 0 16px 45px rgb(52 38 36 / 5%);
+    background-color: #e7eaea;
+}
+
+.profileIdentity {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 32px 36px;
+}
+
+.profileAvatar {
+    display: grid;
+    width: 92px;
+    height: 92px;
+    flex: 0 0 92px;
+    overflow: hidden;
+    place-items: center;
+    border-radius: 50%;
+    background: #c3e8da;
+    color: #083932;
+    border: 1px solid #083932;
+    font-size: 1.8rem;
+}
+
+.profileAvatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profileIdentityText {
+    min-width: 0;
+    flex: 1;
+}
+
+.profileIdentityText h2 {
+    overflow: hidden;
+    margin: 7px 0 4px;    
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-overflow: ellipsis;
+}
+
+.profileIdentityText p {
+    overflow: hidden;
+    margin: 0;
+    color: #77706d;
+
+    text-overflow: ellipsis;
+}
+
+.profilePhotoButton {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 15px;
+    border-radius: 7px;
+    border: 1px solid #083932;
+    background-color: #f2f2f2;
+    font-size: .8rem;
+    cursor: pointer;
+    transition: background .18s ease, border-color .18s ease;
+}
+
+.profilePhotoButton input {
+    display: none;
+}
+
+.profileCardDivider {
+    height: 1px;
+    margin: 0 36px;
+    background: #99b1a7;
+}
+
+.profileDetails,
+.profileForm {
+    padding: 28px 36px 36px;
+}
+
+.profileDetailsHeading,
+.profileFormHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.profileDetailsHeading h2,
+.profileFormHeading h2 {
+    margin: 6px 0 0;
+
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.profileButton {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 15px;
+    border: 1px solid #083932;
+    border-radius: 7px;
+    font: inherit;
+    font-size: .8rem;
+    cursor: pointer;
+    transition: background .18s ease, transform .18s ease;
+}
+
+
+
+
+.profileDetailsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid #083932;
+    background: #083932;
+}
+
+.profileDetail {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    background: #fff;
+}
+
+.profileDetailIcon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    place-items: center;
+    border-radius: 50%;
+    color: #7a938f;;
+}
+
+.profileDetail small {
+    color: #89817e;
+
+    font-size: .75rem;
+}
+
+.profileDetail p {
+    overflow-wrap: anywhere;
+    margin: 5px 0 0;
+
+    font-size: .92rem;
+}
+
+.profileFormGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.profileFormGrid label {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #4a4340;
+
+    font-size: .8rem;
+}
+
+.profileFormGrid label small {
+    color: #8b8380;
+    font-size: .75rem;
+}
+
+.profileFormGrid input {
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0 12px;
+    border: 1px solid #e5deda;
+    border-radius: 6px;
+    outline: none;
+    background: #fff;
+    color: #292625;
+    font: inherit;
+    font-size: .9rem;
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+
+.profileFormGrid input::placeholder {
+    color: #aaa19e;
+    font-size: .75rem;
+}
+
+.profileActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.profileMessage {
+    margin-bottom: 16px;
+    padding: 12px 15px;
+    border: 1px solid #ead8d4;
+    border-radius: 8px;
+    background: #fffaf8;
+    color: #82464a;
+    font-size: .88rem;
+}
+
+.profileFootnote {
+    margin: 18px 4px 0;
+    color: #827a77;
+    font-size: .8rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.profileNotice {
+    margin: 70px auto;
+    padding: 54px 24px;
+    border-radius: 16px;
+    background: #fff;
+    text-align: center;
+}
+
+.profileNotice h1 {
+    margin: 18px 0 8px;
+    font-weight: 500;
+}
+
+@media (max-width: 640px) {
+    .profilePageMain {
+        width: min(100% - 28px, 980px);
+        padding-top: 32px;
+    }
+
+    .profileHeadingIcon {
+        width: 46px;
+        height: 46px;
+        flex: 0 0 46px;
+    }
+
+    .profileIdentity {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 24px 20px;
+    }
+
+    .profileAvatar {
+        width: 72px;
+        height: 72px;
+        flex-basis: 72px;
+    }
+
+    .profileIdentityText h2 {
+        font-size: 1.25rem;
+    }
+
+    .profilePhotoButton {
+        margin-left: 86px;
+    }
+
+    .profileCardDivider {
+        margin: 0 20px;
+    }
+
+    .profileDetails,
+    .profileForm {
+        padding: 24px 20px;
+    }
+
+    .profileDetailsGrid,
+    .profileFormGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .profileDetailsHeading {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 390px) {
+    .profileDetailsHeading {
+        flex-direction: column;
+    }
+
+    .profilePhotoButton {
+        margin-left: 0;
+    }
+}

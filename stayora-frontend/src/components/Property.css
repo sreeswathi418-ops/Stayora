@@ -1,0 +1,262 @@
+.property {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+    width: 80%;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 15px;
+    font-weight: 490;
+}
+    
+.images{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.header{
+    display: flex;
+    justify-content: baseline;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+img{
+    height: 250px;
+    width: 340px;
+    border-radius: 10px;
+}
+.elevationCard{
+    gap:10px;
+    display: inline;
+    flex-direction: column;
+    margin-top: 20px;
+
+    
+}
+
+.elevationCard > div{
+
+    border-radius: 10px;
+    padding: 5px;
+    box-shadow: 0 0 30px rgba(30, 27, 27, 0.15);
+    display: inline;
+}
+
+
+.reviewHeader{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.reviewerIdentity {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 10px;
+}
+
+.reviewerIdentity p {
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+.reviewerAvatar {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    overflow: hidden;
+    place-items: center;
+    border: 2px solid #f0e4e2;
+    border-radius: 50%;
+    background: #eeeae8;
+    color: rgb(201, 158, 158);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+.reviewerAvatar img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviewRating {
+    color: #746361;
+}
+
+.reviewRating span {
+    color: rgb(201, 158, 158);
+}
+
+.reviewsMessage {
+    color: #77706d;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.bookingSide{
+    border-radius: 10px;
+    padding-top: 5%;
+    top: 150px;
+    width: 50%;
+    box-shadow: 0 0 30px rgba(30, 27, 27, 0.15);
+    position: sticky;
+    display: flex;
+    margin-top: 2%;
+    flex-direction: column;
+
+}
+
+.bookingSide h4{
+
+    text-align: center;
+}
+
+.property form{
+
+    display: flex;
+    flex-direction: column;
+    line-height: 110%;
+    
+}
+
+
+.property .bookingSide .footerBooking button{
+    margin-top: 15px;
+    margin-left: 40%;
+    border-radius: 5px;
+    display: block;
+    width: 20%;
+    height: 60%;
+    border: white;
+    background-color: rgb(158, 23, 23);
+    color: white;
+}
+.footerBooking p{
+    display: inline;
+    text-align: center;
+    color: grey;
+    margin-left: 30%;
+}
+.mainPart{
+    display: flex-inline;
+    flex-direction: column;
+    width: 50%;
+}
+.comments{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(206, 200, 200);
+    border-radius: 10px;
+    padding: 10px;
+    width: 45%;
+    margin-bottom: 20px;
+}
+.commentsSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.property form label{
+    margin-bottom: 10px;
+}
+.checks{
+    display: flex;
+    justify-content: baseline;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    flex-direction: row;
+    width: 80%;
+    margin-left: 10%;
+
+}
+.members{
+    border: 1px solid black;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 3%;
+    width: 80%;
+    margin-left: 10%;
+}
+.members select{
+    width: 50%;
+}
+.checkIn{
+    width: 50%;
+    border: 1px solid black;
+    padding: 10px;
+    border-top-left-radius: 20px;
+        
+}
+
+.checkIn input{
+    border: white;
+}
+.checkOut input{
+    border: white;
+}
+.checkOut{
+    
+    border-top-right-radius: 20px;
+    width: 50%;
+    border: 1px solid black;
+    padding: 10px;
+}
+.members select{
+    border: white;
+    width: 100%;
+}
+
+
+
+.footerBooking button:hover{
+
+    box-shadow: 0.5px 0.5px 1px 1px grey;
+}
+.footerBooking{
+    margin-top: 2%;
+}
+.middle{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.discount{
+    margin-top: 10%;
+    height: 20%;
+    width: 50%;
+    text-align: center;
+    color: white;
+    align-self: center;
+    margin-bottom: 5%;
+    background-color: rgb(39, 130, 65);
+    border-style:dashed;
+
+}
+.success {
+    position: fixed;
+    height: 400px;
+    top:0px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 450px; 
+    margin-top: 60px;
+    width: 500px;
+    z-index: 3000;
+    inset:0;
+    box-shadow: 2px 2px 2px 2px grey;
+    padding: 20px;
+    color: rgb(158, 23, 23);
+    font-family:'Courier New', Courier, monospace;
+    font-size: 15px;
+    line-height: 26px;
+    border-radius: 20px;
+}

@@ -1,0 +1,23 @@
+.imageContainer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 15px;
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
+    margin-bottom: 30px;
+}
+.imageContainer img{
+    
+    height:200px;
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    
+}
+.details{
+    line-height: 0px;
+}

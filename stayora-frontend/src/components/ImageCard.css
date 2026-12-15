@@ -1,0 +1,35 @@
+.imageCard:hover{
+    border-radius: 20px;
+    cursor: pointer;
+    
+}
+.imageCard{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    flex: 0 0 240px;
+    min-width: 0;
+    font-weight: bold;
+}
+.details{
+    line-height: 2px;
+}
+.address{
+    display: flex;
+    flex-wrap: wrap;
+}
+.imageCard i{
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 10px;
+    color: aliceblue;
+}
+@media (max-width: 990px) {
+
+    .imageCard img{
+        width: 70%;
+        height: 70%;
+        margin-left: 5px;
+        margin-right:2px;
+    }
+}

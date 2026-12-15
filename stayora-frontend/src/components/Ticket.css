@@ -1,0 +1,27 @@
+.ticket{
+
+    border-style: double;
+    margin: 5%;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+.ticket button{
+   align-self: center;
+   width: 70px;
+   height: 30px;
+   background-color: rgb(201, 158, 158);
+   color: white;
+   border-radius: 10px;
+}
+.ticket h3{
+    text-align: center;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}
